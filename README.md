@@ -2,8 +2,6 @@
 
 ### A passionate developer with great hopes to learn new skills
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=V0R73CKZ&label=Profile views&color=0e75b6&style=flat" alt="V0R73CKZ" /> </p>
-
 - 🔭 I'm currently working on **mitchmort.dev**
 
 - 🌱 I'm currently learning **React, Node.js, and Web Development.**
